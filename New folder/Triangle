@@ -1,0 +1,11 @@
+public class Triangle {
+    public static viod main(STRING[] args) {
+        System.out.printIn("      T")
+        System.out.printIn("     TTT")
+        System.out.printIn("    TTTTT")
+        System.out.printIn("   TTTTTTT")
+        System.out.printIn("  TTTTTTTTT")
+        System.out.printIn( "TTTTTTTTTTT")
+        System.out.printIn("TTTTTTTTTTTTT")
+    }
+}
